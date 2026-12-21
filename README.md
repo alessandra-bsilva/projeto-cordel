@@ -19,4 +19,9 @@ O objetivo principal foi praticar o uso de fontes externas, adaptação de taman
 
  <a href="https://alessandra-bsilva.github.io/projeto-cordel/">Acesse o projeto online aqui</a>
 
+
+
+ 
+  ![Mockup do Projeto Cordel](imagens/mockup.jpg)
+
 <footer>Desenvolvido por Alessandra através da aulas do CursoemVideo</footer>
